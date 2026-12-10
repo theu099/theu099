@@ -56,6 +56,12 @@
 
 ---
 
+### 📫 Contato
+
+<p align="center">
+  <a href="mailto:matheus.rcosta2005@gmail.com"><img src="https://img.shields.io/badge/Email-matheus.rcosta2005%40gmail.com-6fd39a?style=for-the-badge&logo=gmail&logoColor=0d1117&labelColor=0d1117" alt="Email" /></a>
+</p>
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6fd39a,100:0d1117&height=100&section=footer" alt="footer"/>
 </p>

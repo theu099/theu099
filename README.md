@@ -34,12 +34,12 @@
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| 🎬 **Painel Mídia ADEB Guará** | Painel para a equipe de mídia da igreja: organização de escalas e tarefas | Cloudflare Workers · D1 · JavaScript |
-| 📱 **MK Acessórios** | Site e catálogo digital de uma loja de acessórios para celular | JavaScript · HTML · CSS |
-| 💰 **Nexo Finanças** | Sistema de controle financeiro pessoal (beta) | JavaScript |
-| 🏢 **Nexo Empresas** | Base de dados e regras de negócio para gestão empresarial | PostgreSQL · PL/pgSQL |
+| 🎬 **[Painel Mídia ADEB Guará](https://github.com/theu099/painel-midia-adeb-guara-portfolio)** | Escalas de voluntários, eventos e automação de vídeo para a equipe de mídia de uma igreja | Cloudflare Workers · D1 · JavaScript |
+| 📱 **[MK Acessórios](https://github.com/theu099/mk-acessorios-portfolio)** | Site e catálogo digital de uma loja de acessórios para celular | JavaScript · HTML · CSS |
+| 💰 **[Nexo Finanças](https://github.com/theu099/nexo-financas-portfolio)** | Controle financeiro pessoal e compartilhado (beta) | JavaScript · Supabase |
+| 🏢 **[Nexo Empresas](https://github.com/theu099/nexo-empresas-portfolio)** | ERP multiempresa: financeiro, vendas, estoque e equipe | React · TypeScript · Supabase |
 
-> Alguns projetos são privados por serem de clientes. Posso mostrar mais detalhes em uma conversa!
+> 🔒 O código desses projetos é privado. Clique no nome para ver prints, funcionalidades e arquitetura de cada um.
 
 ---
 

@@ -10,7 +10,7 @@
   </a>
 </p>
 
----
+<img src="assets/divider.svg" width="100%" />
 
 ### 👨‍💻 Sobre mim
 
@@ -20,7 +20,7 @@
 - 💬 Pode me chamar para falar sobre **JavaScript, sites e automação**
 - ⚡ Curiosidade: comecei pela lógica com Portugol e hoje coloco projetos em produção na nuvem
 
----
+<img src="assets/divider.svg" width="100%" />
 
 ### 🛠️ Tecnologias
 
@@ -28,20 +28,54 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,nodejs,postgres,supabase,cloudflare,git,github,vscode&perline=11" alt="tecnologias" />
 </p>
 
----
+<img src="assets/divider.svg" width="100%" />
 
 ### 📂 Projetos em destaque
 
-| Projeto | Descrição | Stack |
-|---|---|---|
-| 🎬 **[Painel Mídia ADEB Guará](https://github.com/theu099/painel-midia-adeb-guara-portfolio)** | Escalas de voluntários, eventos e automação de vídeo para a equipe de mídia de uma igreja | Cloudflare Workers · D1 · JavaScript |
-| 📱 **[MK Acessórios](https://github.com/theu099/mk-acessorios-portfolio)** | Site e catálogo digital de uma loja de acessórios para celular | JavaScript · HTML · CSS |
-| 💰 **[Nexo Finanças](https://github.com/theu099/nexo-financas-portfolio)** | Controle financeiro pessoal e compartilhado (beta) | JavaScript · Supabase |
-| 🏢 **[Nexo Empresas](https://github.com/theu099/nexo-empresas-portfolio)** | ERP multiempresa: financeiro, vendas, estoque e equipe | React · TypeScript · Supabase |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/theu099/painel-midia-adeb-guara-portfolio"><img src="assets/adeb.webp" alt="Painel da Mídia ADEB Guará" width="100%" /></a>
+      <h3>🎬 <a href="https://github.com/theu099/painel-midia-adeb-guara-portfolio">Painel da Mídia · ADEB Guará</a></h3>
+      Escalas de voluntários, eventos, equipamentos e automação de vídeo com IA para a equipe de mídia de uma igreja.<br/><br/>
+      <img src="https://img.shields.io/badge/em%20produção-6fd39a?style=flat-square&labelColor=0d1117" />
+      <img src="https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white" />
+      <img src="https://img.shields.io/badge/D1-0d1117?style=flat-square&logo=sqlite&logoColor=white" />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/theu099/mk-acessorios-portfolio"><img src="assets/mk.webp" alt="MK Acessórios" width="100%" /></a>
+      <h3>📱 <a href="https://github.com/theu099/mk-acessorios-portfolio">MK Acessórios</a></h3>
+      Site e catálogo digital com 149 produtos, busca, filtros e pedido pronto pelo WhatsApp. No ar para um cliente real.<br/><br/>
+      <img src="https://img.shields.io/badge/no%20ar-22c55e?style=flat-square&labelColor=0d1117" />
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+      <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" />
+      <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/theu099/nexo-financas-portfolio"><img src="assets/nf.webp" alt="Nexo Finanças" width="100%" /></a>
+      <h3>💰 <a href="https://github.com/theu099/nexo-financas-portfolio">Nexo Finanças</a></h3>
+      Finanças pessoais e da casa: saldo do mês, metas, parcelas e contas divididas pela renda, em tempo real. Visual novo ✨<br/><br/>
+      <img src="https://img.shields.io/badge/beta-2dd4bf?style=flat-square&labelColor=0d1117" />
+      <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+      <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/theu099/nexo-empresas-portfolio"><img src="assets/ne.webp" alt="Nexo Empresas" width="100%" /></a>
+      <h3>🏢 <a href="https://github.com/theu099/nexo-empresas-portfolio">Nexo Empresas</a></h3>
+      ERP multiempresa: painel, clientes, produtos, estoque e equipe com permissões, tudo isolado por empresa no banco.<br/><br/>
+      <img src="https://img.shields.io/badge/em%20desenvolvimento-f0b429?style=flat-square&labelColor=0d1117" />
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
+    </td>
+  </tr>
+</table>
 
-> 🔒 O código desses projetos é privado. Clique no nome para ver prints, funcionalidades e arquitetura de cada um.
-
----
+> 🔒 O código desses projetos é privado. Clique em um projeto para ver o tour animado, as telas, as funcionalidades e a arquitetura.
 
 ### 📊 Estatísticas
 
@@ -54,7 +88,7 @@
   <img src="https://streak-stats.demolab.com?user=theu099&hide_border=true&background=0d1117&ring=6fd39a&fire=6fd39a&currStreakLabel=6fd39a&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub streak" />
 </p>
 
----
+<img src="assets/divider.svg" width="100%" />
 
 ### 📫 Contato
 

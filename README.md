@@ -6,7 +6,7 @@
 <!-- Texto digitando -->
 <p align="center">
   <a href="https://github.com/theu099">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=6FD39A&center=true&vCenter=true&width=520&lines=Ol%C3%A1%2C+eu+sou+o+Matheus+%F0%9F%91%8B;Desenvolvedor+Full+Stack+em+forma%C3%A7%C3%A3o;JavaScript+%7C+Cloudflare+Workers+%7C+PostgreSQL;Transformando+ideias+em+sistemas+reais" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=6FD39A&center=true&vCenter=true&width=520&lines=Ol%C3%A1%2C+eu+sou+o+Matheus+%F0%9F%91%8B;Desenvolvedor+Full+Stack+em+forma%C3%A7%C3%A3o;JavaScript+%7C+Cloudflare+Workers+%7C+PostgreSQL;Formado+em+Java+pelo+SENAI+%2B+Ex%C3%A9rcito;Transformando+ideias+em+sistemas+reais" alt="Typing SVG" />
   </a>
 </p>
 
@@ -18,14 +18,34 @@
 - 🚀 Construo sistemas web para negócios e comunidades reais
 - 🌱 Estudando atualmente: **Cloudflare Workers, D1 e bancos de dados com PostgreSQL**
 - 💬 Pode me chamar para falar sobre **JavaScript, sites e automação**
+- 🎓 Formado em **Desenvolvimento Java** pelo SENAI em parceria com o Exército Brasileiro
 - ⚡ Curiosidade: comecei pela lógica com Portugol e hoje coloco projetos em produção na nuvem
+
+<img src="assets/divider.svg" width="100%" />
+
+### 🎓 Formação
+
+<table>
+  <tr>
+    <td width="96" align="center" valign="middle">
+      <img src="https://skillicons.dev/icons?i=java" width="64" alt="Java" />
+    </td>
+    <td valign="middle">
+      <b>Desenvolvimento Java</b> · Curso concluído em 2026<br/>
+      <sub>SENAI · Exército Brasileiro</sub><br/><br/>
+      <img src="https://img.shields.io/badge/concluído-6fd39a?style=flat-square&labelColor=0d1117" />
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+      <img src="https://img.shields.io/badge/Orientação%20a%20objetos-0d1117?style=flat-square" />
+    </td>
+  </tr>
+</table>
 
 <img src="assets/divider.svg" width="100%" />
 
 ### 🛠️ Tecnologias
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,nodejs,postgres,supabase,cloudflare,git,github,vscode&perline=11" alt="tecnologias" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,java,bootstrap,nodejs,postgres,supabase,cloudflare,git,github,vscode&perline=12" alt="tecnologias" />
 </p>
 
 <img src="assets/divider.svg" width="100%" />
